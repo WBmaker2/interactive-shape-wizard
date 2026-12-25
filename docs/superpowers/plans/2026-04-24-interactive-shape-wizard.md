@@ -12,7 +12,7 @@
 
 ## Current Project Context
 
-- Workspace root: `/Users/kimhongnyeon/Dev/codex/interactive-shape-wizard`
+- Workspace root: `~/Dev/codex/interactive-shape-wizard`
 - Current state: empty directory, not a git repository yet.
 - Local instruction: use respectful Korean (`존대말`) for user-facing copy and responses.
 - Product language: Korean, aimed at grades 3-4 math geometry lessons.
